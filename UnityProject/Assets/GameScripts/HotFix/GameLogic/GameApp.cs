@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using System.Reflection;
+using Cysharp.Threading.Tasks;
 using GameLogic;
 #if ENABLE_OBFUZ
 using Obfuz;
@@ -36,12 +37,13 @@ public partial class GameApp
 
     private static void StartGameLogic()
     {
-        // GameEvent.Get<ILoginUI>().ShowLoginUI();
-        // GameModule.UI.ShowUIAsync<BattleMainUI>();
-
         // 切换场景
         _ = GameModule.UI;
-        GameModule.Scene.LoadSceneAsync("Hall");
+        _ = GameModule.Scene.LoadSceneAsync("Hall").ContinueWith(_ =>
+        {
+            //
+            WorldManager.CreateWorld<GameLogic.Hall.HallWorld>();
+        });
     }
 
     private static void Release()

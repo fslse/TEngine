@@ -10,6 +10,8 @@ namespace GameLogic.Battle
         {
             base.OnCreate();
             Debug.Log(">>> BattleWorld.OnCreate");
+
+            var task = GameModule.Resource.LoadGameObjectAsync("Actor_1000");
         }
     }
 }
