@@ -1,7 +1,8 @@
 {
   "dependencies": {
     "com.code-philosophy.hybridclr": "https://github.com/focus-creative-games/hybridclr_unity.git",
-	"com.fantasy.next.unity": "file:../../FantasyNext/Packages/Client/Unity",
+    "com.fantasy.next.unity": "file:../../FantasyNext/Packages/Client/Unity",
+    "com.kyrylokuzyk.primetween": "file:../Packages/com.kyrylokuzyk.primetween.tgz",
     "com.unity.feature.2d": "2.0.2",
     "com.unity.ide.rider": "3.0.40",
     "com.unity.ide.visualstudio": "2.0.26",
