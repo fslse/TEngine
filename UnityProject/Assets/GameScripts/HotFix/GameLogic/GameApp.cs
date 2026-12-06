@@ -5,6 +5,7 @@ using GameLogic;
 using Obfuz;
 #endif
 using TEngine;
+
 #pragma warning disable CS0436
 
 
@@ -32,13 +33,17 @@ public partial class GameApp
         Log.Warning("======= StartGameLogic =======");
         StartGameLogic();
     }
-    
+
     private static void StartGameLogic()
     {
         // GameEvent.Get<ILoginUI>().ShowLoginUI();
-        GameModule.UI.ShowUIAsync<BattleMainUI>();
+        // GameModule.UI.ShowUIAsync<BattleMainUI>();
+
+        // 切换场景
+        _ = GameModule.UI;
+        GameModule.Scene.LoadSceneAsync("Hall");
     }
-    
+
     private static void Release()
     {
         SingletonSystem.Release();

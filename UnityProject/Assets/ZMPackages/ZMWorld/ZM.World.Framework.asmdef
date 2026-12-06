@@ -1,0 +1,16 @@
+{
+    "name": "ZM.World.Framework",
+    "rootNamespace": "",
+    "references": [
+        "GUID:a1eff1019d1939d4b81d7dae7244778b"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

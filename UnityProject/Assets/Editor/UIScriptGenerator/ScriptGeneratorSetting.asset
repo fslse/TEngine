@@ -23,6 +23,8 @@ MonoBehaviour:
     isGeneric: 0
   - uiTypeName: UIWidget
     isGeneric: 0
+  - uiTypeName: UIWindowWrapper
+    isGeneric: 0
   NullableEnable: 1
   scriptGenerateRule:
   - uiElementRegex: m_go
